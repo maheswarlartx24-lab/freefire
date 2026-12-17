@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>More About Free Fire</title>
+
+    <style>
+
+        /* Background */
+        body {
+            background: linear-gradient(135deg, #101010, #241000, #101010);
+            background-size: 300% 300%;
+            animation: backgroundMove 10s infinite alternate;
+
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* Background animation */
+        @keyframes backgroundMove {
+            0% {
+                background-position: 0% 50%;
+            }
+            100% {
+                background-position: 100% 50%;
+            }
+        }
+
+        /* Main heading */
+        h1 {
+            color: orange;
+            text-align: center;
+            font-size: 40px;
+            text-shadow: 0 0 10px orange, 0 0 25px red;
+
+            animation: titleAnimation 2s infinite alternate;
+        }
+
+        @keyframes titleAnimation {
+            from {
+                transform: scale(1);
+                text-shadow: 0 0 10px orange;
+            }
+            to {
+                transform: scale(1.05);
+                text-shadow: 0 0 25px orange, 0 0 40px red;
+            }
+        }
+
+        h2 {
+            color: #ff6600;
+        }
+
+        /* Animated sections */
+        .section {
+            background: rgba(40, 40, 40, 0.9);
+            padding: 20px;
+            margin: 25px auto;
+            border-radius: 12px;
+            max-width: 900px;
+            border-left: 5px solid orange;
+
+            box-shadow: 0 0 10px rgba(255, 115, 0, 0.2);
+
+            opacity: 0;
+            animation: slideIn 0.8s ease forwards;
+
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+
+        /* Cards appear one after another */
+        .section:nth-of-type(1) {
+            animation-delay: 0.2s;
+        }
+
+        .section:nth-of-type(2) {
+            animation-delay: 0.4s;
+        }
+
+        .section:nth-of-type(3) {
+            animation-delay: 0.6s;
+        }
+
+        .section:nth-of-type(4) {
+            animation-delay: 0.8s;
+        }
+
+        .section:nth-of-type(5) {
+            animation-delay: 1s;
+        }
+
+        .section:nth-of-type(6) {
+            animation-delay: 1.2s;
+        }
+
+        .section:nth-of-type(7) {
+            animation-delay: 1.4s;
+        }
+
+        .section:nth-of-type(8) {
+            animation-delay: 1.6s;
+        }
+
+        .section:nth-of-type(9) {
+            animation-delay: 1.8s;
+        }
+
+        .section:nth-of-type(10) {
+            animation-delay: 2s;
+        }
+
+        /* Slide animation */
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Hover animation */
+        .section:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 0 25px orange;
+            border-left: 5px solid red;
+        }
+
+        p, li {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        li {
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        li:hover {
+            color: orange;
+            transform: translateX(8px);
+        }
+
+        /* Button design */
+        button {
+            background: linear-gradient(45deg, orange, red);
+            color: black;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+
+            transition: 0.4s;
+
+            box-shadow: 0 0 10px orange;
+
+            animation: buttonGlow 2s infinite alternate;
+        }
+
+        @keyframes buttonGlow {
+            from {
+                box-shadow: 0 0 5px orange;
+            }
+            to {
+                box-shadow: 0 0 20px red;
+            }
+        }
+
+        button:hover {
+            background: white;
+            color: red;
+            transform: scale(1.1);
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        .back {
+            text-align: center;
+            margin: 40px;
+            animation: slideIn 1s ease forwards;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            color: orange;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>MORE ABOUT FREE FIRE</h1>
+
+    <div class="section">
+        <h2>1. Ranking System</h2>
+        <p>
+            Free Fire has a competitive ranking system.
+            Players can increase their ranks by playing ranked
+            matches and performing well.
+        </p>
+        <ul>
+            <li>Bronze</li>
+            <li>Silver</li>
+            <li>Gold</li>
+            <li>Platinum</li>
+            <li>Diamond</li>
+            <li>Heroic</li>
+            <li>Master</li>
+            <li>Grandmaster</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>2. Gloo Wall</h2>
+        <p>
+            Gloo Wall is a defensive item in Free Fire.
+            It creates temporary cover to protect players
+            from enemy attacks. Players can use it during
+            battles to defend themselves.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>3. In-Game Currency</h2>
+        <p>
+            Free Fire has different currencies that players
+            can use to obtain items and rewards.
+        </p>
+        <ul>
+            <li>Gold - Used to purchase selected items.</li>
+            <li>Diamonds - Used to purchase premium items.</li>
+            <li>Event Tokens - Used to exchange event rewards.</li>
+            <li>Guild Tokens - Used for selected guild rewards.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>4. Guild System</h2>
+        <p>
+            A guild is a group of players who play together.
+            Players can join guilds, make friends, participate
+            in guild activities and enjoy team battles.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>5. Training Ground</h2>
+        <p>
+            Training Ground is a place where players can
+            practise their gaming skills.
+        </p>
+        <ul>
+            <li>Improve headshot accuracy.</li>
+            <li>Practise sniper aiming.</li>
+            <li>Learn weapon control.</li>
+            <li>Practise Gloo Wall placement.</li>
+            <li>Improve movement skills.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>6. Free Fire MAX</h2>
+        <p>
+            Free Fire MAX is an enhanced version of Free Fire.
+            It provides improved graphics, better visual
+            effects, detailed environments and enhanced
+            animations.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>7. Custom Room</h2>
+        <p>
+            Custom Rooms allow players to create private
+            matches and invite their friends. Players can
+            organize friendly competitions and tournaments.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>8. Esports and Tournaments</h2>
+        <p>
+            Free Fire has a competitive esports scene.
+            Professional teams participate in tournaments
+            and compete for championships.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>9. Character and Weapon Customization</h2>
+        <p>
+            Players can customize their gaming experience
+            using different outfits, weapon skins, backpacks,
+            parachutes, emotes and vehicle skins.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>10. Tips and Tricks for Beginners</h2>
+        <ul>
+            <li>Always stay inside the safe zone.</li>
+            <li>Use Gloo Walls for protection.</li>
+            <li>Practise aiming regularly.</li>
+            <li>Choose suitable weapons.</li>
+            <li>Communicate with teammates.</li>
+            <li>Carry medical supplies.</li>
+            <li>Improve your movement skills.</li>
+        </ul>
+    </div>
+
+    <div class="back">
+        <button onclick="window.location.href='index.html'">
+            ← Back to Home
+        </button>
+    </div>
+
+    <footer>
+        <p>FREE FIRE FAN WEBSITE</p>
+        <p>Survive • Fight • Win • BOOYAH!</p>
+    </footer>
+
+</body>
+</html>
