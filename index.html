@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free Fire</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-image: url("free.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #ff4500;
+            font-size: 40px;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.95);
+            padding: 18px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: orange;
+            transform: scale(1.1);
+        }
+
+        section {
+            background: rgba(0, 0, 0, 0.82);
+            margin: 25px;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        section h1 {
+            color: #ff4500;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        h2 {
+            color: #00e5ff;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            background: orangered;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: darkred;
+            transform: scale(1.05);
+        }
+
+        /* NEW FEATURES */
+
+        .new-features {
+            background: rgba(16, 24, 32, 0.95);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .new-features h1 {
+            color: orange;
+            text-align: center;
+        }
+
+        .feature {
+            background: #202d3a;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 5px solid cyan;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .feature:hover {
+            background: #30465a;
+            transform: translateX(8px);
+        }
+
+        .feature h2 {
+            color: #00e5ff;
+        }
+
+        footer {
+            background: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* MOBILE FRIENDLY */
+
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                margin: 7px;
+                font-size: 14px;
+            }
+
+            section {
+                margin: 12px;
+                padding: 15px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>🔥 FREE FIRE 🔥</h1>
+        <p>Clash Squad | Battle Royale | Lone Wolf</p>
+    </header>
+
+    <nav>
+        <a href="#modes">Game Modes</a>
+        <a href="#about">About</a>
+        <a href="#maps">Maps</a>
+        <a href="#weapons">Weapons</a>
+        <a href="#characters">Characters</a>
+        <a href="#features">New Features</a>
+    </nav>
+
+    <section id="modes">
+
+        <h1>Free Fire - Game Modes</h1>
+
+        <h2>Battle Royale</h2>
+        <p>
+            A player lands on an island. The player collects
+            weapons and equipment to survive against other players.
+        </p>
+
+        <h2>Clash Squad</h2>
+        <p>
+            Two teams fight against each other.
+            The team that wins the required rounds becomes the winner.
+        </p>
+
+        <h2>Lone Wolf</h2>
+        <p>
+            Two players fight against each other.
+            The player who wins the match becomes the winner.
+        </p>
+
+    </section>
+
+    <section id="about">
+
+        <h1>About Free Fire</h1>
+
+        <p>We can buy diamonds by spending money in Free Fire.</p>
+        <p>With diamonds, we can buy bundles and gun skins.</p>
+        <p>We have many characters with different abilities.</p>
+        <p>We can also participate in different spins to win rewards.</p>
+
+        <button class="btn"
+            onclick="window.location.href='free fire.html'">
+            Know More →
+        </button>
+
+    </section>
+
+    <section id="maps">
+
+        <h1>About Maps</h1>
+
+        <p>🏝️ Bermuda</p>
+        <p>🏜️ Purgatory</p>
+        <p>🌵 Kalahari</p>
+        <p>🏔️ Alpine</p>
+        <p>🌆 NeXTerra</p>
+
+    </section>
+
+    <section id="weapons">
+
+        <h1>Weapons</h1>
+
+        <p>
+            Players can use different guns, such as MP40,
+            SCAR, AWM and M1887.
+        </p>
+
+    </section>
+
+    <section id="characters">
+
+        <h1>Characters</h1>
+
+        <p>
+            Free Fire has many characters with unique
+            special abilities.
+        </p>
+
+        <h1>Rank System</h1>
+
+        <p>
+            Players can improve their ranks by performing
+            well in ranked matches.
+        </p>
+
+    </section>
+
+    <!-- NEW FREE FIRE FEATURES -->
+
+    <section class="new-features" id="features">
+
+        <h1>🔥 NEW FREE FIRE FEATURES</h1>
+
+        <div class="feature">
+            <h2>🦉 Snowy Owl Flying</h2>
+            <p>
+                Fly across the battlefield and explore the map from the sky.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h2>❄️ Frost Castle</h2>
+            <p>
+                Explore the new snowy Bermuda location and collect rewards.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h2>🛡️ Frost Fortress</h2>
+            <p>
+                Protect your squad with a powerful defensive structure.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h2>🔫 Frost Weapons</h2>
+            <p>
+                Use special ice weapons with bonus damage effects.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h2>🌪️ Flight Mechanic</h2>
+            <p>
+                Use updrafts and aerial rolls to move around the battlefield.
+            </p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>🔥 Free Fire Fan Website | BOOYAH! 🔥</p>
+        <p>Created by a Free Fire Fan</p>
+    </footer>
+
+</body>
+</html>
+
+
+
